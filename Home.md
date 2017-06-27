@@ -25,3 +25,9 @@ With `c++-mode` and `modern-c++-font-lock-mode` enabled, you will see by default
 Add `(setq modern-c++-attributes nil)` in your init file to disable font locking for C++ attributes. Now, `[[maybe_unused]]` is no more highlighted:
 
 <p align="center"><img src="https://raw.githubusercontent.com/ludwigpacifici/modern-cpp-font-lock/master/img/attributes-off.png"/></p>
+
+## Known issues
+
+### Correct string literals display
+
+With `modern-c++-literal-string` set to `t`, string literals will be displayed correctly with `cc-mode >= 5.33`.
